@@ -1,0 +1,83 @@
+{
+  "awsAuthRefresh": "AWS_CONFIG_FILE=/Users/stse/.aws/slack-claude-config /opt/homebrew/opt/awscli/bin/aws sso login --profile slack-claude",
+  "env": {
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "us.anthropic.claude-opus-4-6-v1",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "us.anthropic.claude-sonnet-4-6",
+    "AWS_CONFIG_FILE": "/Users/stse/.aws/slack-claude-config",
+    "AWS_PROFILE": "slack-claude",
+    "CLAUDE_CODE_ENABLE_TELEMETRY": "1",
+    "CLAUDE_CODE_USE_BEDROCK": "1",
+    "DISABLE_ERROR_REPORTING": "1",
+    "DISABLE_TELEMETRY": "1",
+    "OTEL_EXPORTER_OTLP_ENDPOINT": "https://claude-otel-exporter.tinyspeck.com",
+    "OTEL_EXPORTER_OTLP_PROTOCOL": "http/protobuf",
+    "OTEL_METRICS_EXPORTER": "otlp",
+    "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
+    "ANTHROPIC_MODEL": "us.anthropic.claude-opus-4-6-v1",
+    "CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY": "1"
+  },
+  "permissions": {
+    "defaultMode": "plan"
+  },
+  "model": "us.anthropic.claude-opus-4-6-v1",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/stse/.claude/hooks/claude-otel-post-tool-use.sh"
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "npx -y ccstatusline@latest",
+    "padding": 0
+  },
+  "enabledPlugins": {
+    "claude-md-management@claude-plugins-official": true,
+    "pr-review-toolkit@claude-plugins-official": true,
+    "feature-dev@claude-plugins-official": true,
+    "jira@slack-android-marketplace": true,
+    "team-code-slackforce@slack-android-marketplace": true,
+    "superpowers@claude-plugins-official": true,
+    "kotlin-lsp@claude-plugins-official": true
+  },
+  "otelHeadersHelper": "/usr/local/bin/slack-claude --otel-helper",
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": [
+      "Swallowing the goat 🐐",
+      "Not making saddles 🐴",
+      "Drinking from the firehose 🚒",
+      "Chilling to Huddles music 🎧",
+      "@here'ing in #general 📣",
+      "Gently suggesting using threads 🧵",
+      "Not checking my email ever 📧",
+      "Finding the perfect reacji 🤔",
+      "Being raccooned 🦝",
+      "Catching up ⏩",
+      "Huddling with the team 💬",
+      "Making a new channel for that ➕",
+      "Fri-yaying 🎉",
+      "Hugging the elephant 🐘",
+      "Hummus 🧆",
+      "Cooking up an #internal-beef 🥩",
+      "Reading recap with a coffee ☕",
+      "Focus weeking 🤫",
+      "Channeling my inner thread #️⃣",
+      "Earning Checkpoint badges 🏅",
+      "What would Cal say? 🩳",
+      "Uninstalling Teams... 🚮",
+      "Reading Slack release notes for fun... 📖",
+      "Submitting Slackday video before 2pm PT... 🎬",
+      "Pencils down in 3...2...1... ✏️",
+      "Accidentally joining the wrong huddle... 🎧"
+    ]
+  }
+}

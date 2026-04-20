@@ -1,0 +1,36 @@
+# Backup files
+*.bak
+*.orig
+
+# Caches
+**/cache
+paste-cache/
+stats-cache.json
+statsig/
+
+# Check files
+slack-claude-*
+
+# Ephemeral data
+.claude
+backups/
+debug/
+downloads/
+file-history/
+hooks/.counters/
+ide/
+plans/
+plugins/
+projects/
+tasks/
+todos/
+usage-data/
+
+# Sensitive / local
+history.jsonl
+settings.local.json
+
+# Session data
+session-env/
+sessions/
+shell-snapshots/
